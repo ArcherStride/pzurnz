@@ -1,0 +1,7 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Hadolint configuration passed explicitly via --config ops/lint/hadolint.yaml.
+failure-threshold: style
+disable-ignore-pragma: true
+override:
+  error:
+    - DL1001
