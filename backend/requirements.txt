@@ -3,7 +3,7 @@ fastapi==0.165.0
 uvicorn==0.54.0
 httpx==0.28.1
 pydantic==2.14.4
-cryptography==50.0.2
+cryptography==51.0.1
 pyrate-limiter==4.5.1
 # negcycle (Bellman-Ford deep scan, arbitrage/deepscan.py). Same pin as requirements-sidecar.txt — numpy is
 # already proven in a frozen onefile binary on Windows there. Optional at runtime: deepscan degrades to nothing.
